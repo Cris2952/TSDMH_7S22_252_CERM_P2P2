@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_P2E2_CERM</string>
+    <string name="titulo">Arquitectura de computadoras</string>
+    <string name="cal">Calificar</string>
+    <string name="contestadas"></string>
+
+        <string name="Pre1">¿Qué es la arquitectura de computadoras?</string>
+        <string name="Pre1Res1">El diseño del gabinete</string>
+        <string name="Pre1Res2">La organización interna del hardware</string>
+        <string name="Pre1Res3">El lenguaje de programación usado</string>
+
+        <string name="Pre2">¿Cuál es la unidad encargada de ejecutar las instrucciones?</string>
+        <string name="Pre2Res1">ALU</string>
+        <string name="Pre2Res2">CPU</string>
+        <string name="Pre2Res3">RAM</string>
+
+        <string name="Pre3">La ALU se encarga de:</string>
+        <string name="Pre3Res1">Almacenar datos</string>
+        <string name="Pre3Res2">Realizar operaciones aritméticas y lógicas</string>
+        <string name="Pre3Res3">Mostrar resultados en pantalla</string>
+
+        <string name="Pre4">¿Qué componente almacena instrucciones y datos temporalmente?</string>
+        <string name="Pre4Res1">Disco duro</string>
+        <string name="Pre4Res2">RAM</string>
+        <string name="Pre4Res3">ROM</string>
+
+        <string name="Pre5">¿Qué significa CPU?</string>
+        <string name="Pre5Res1">Central Processing Unit</string>
+        <string name="Pre5Res2">Computer Power Unit</string>
+        <string name="Pre5Res3">Control Processing User</string>
+
+        <string name="Pre6">La memoria ROM se caracteriza por:</string>
+        <string name="Pre6Res1">Ser volátil</string>
+        <string name="Pre6Res2">Ser de solo lectura</string>
+        <string name="Pre6Res3">Guardar datos del usuario</string>
+
+        <string name="Pre7">¿Qué parte de la CPU controla el flujo de datos?</string>
+        <string name="Pre7Res1">Unidad de control</string>
+        <string name="Pre7Res2">ALU</string>
+        <string name="Pre7Res3">Caché</string>
+
+        <string name="Pre8">La memoria caché sirve para:</string>
+        <string name="Pre8Res1">Guardar programas instalados</string>
+        <string name="Pre8Res2">Acelerar el acceso a datos frecuentes</string>
+        <string name="Pre8Res3">Mejorar la conexión a Internet</string>
+
+        <string name="Pre9">El bus de datos se usa para:</string>
+        <string name="Pre9Res1">Transportar información entre componentes</string>
+        <string name="Pre9Res2">Cargar el sistema operativo</string>
+        <string name="Pre9Res3">Encender la computadora</string>
+
+        <string name="Pre10">¿Qué tipo de memoria es no volátil?</string>
+        <string name="Pre10Res1">RAM</string>
+        <string name="Pre10Res2">ROM</string>
+        <string name="Pre10Res3">Caché</string>
+
+        <string name="Pre11">¿Qué nivel de memoria es el más rápido?</string>
+        <string name="Pre11Res1">Caché</string>
+        <string name="Pre11Res2">RAM</string>
+        <string name="Pre11Res3">Disco duro</string>
+
+        <string name="Pre12">¿Qué es un ciclo de instrucción?</string>
+        <string name="Pre12Res1">Una secuencia de encendido</string>
+        <string name="Pre12Res2">El proceso de buscar, decodificar y ejecutar una instrucción</string>
+        <string name="Pre12Res3">El tiempo que tarda en arrancar el sistema</string>
+
+        <string name="Pre13">¿Qué significa que una arquitectura sea de 64 bits?</string>
+        <string name="Pre13Res1">Usa 64 núcleos</string>
+        <string name="Pre13Res2">Maneja palabras de 64 bits</string>
+        <string name="Pre13Res3">Tiene 64 puertos USB</string>
+
+        <string name="Pre14">¿Qué componente se comunica directamente con todos los demás?</string>
+        <string name="Pre14Res1">CPU</string>
+        <string name="Pre14Res2">GPU</string>
+        <string name="Pre14Res3">ROM</string>
+
+        <string name="Pre15">La unidad de control:</string>
+        <string name="Pre15Res1">Ejecuta operaciones matemáticas</string>
+        <string name="Pre15Res2">Interpreta y dirige las instrucciones del programa</string>
+        <string name="Pre15Res3">Almacena datos</string>
+
+
+
+
+
+</resources>
